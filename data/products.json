@@ -1,0 +1,154 @@
+[
+  {
+    "id": 1,
+    "name": "Handmade Diya Set (Pack of 12)",
+    "category": "Spiritual",
+    "price": 299,
+    "originalPrice": 450,
+    "description": "Beautiful handcrafted clay diyas perfect for festivals and celebrations. Each diya is carefully molded and painted by skilled artisans from rural Punjab.",
+    "ingredients": ["Natural Clay", "Eco-friendly Paint", "Cotton Wick", "Mustard Oil"],
+    "benefits": ["100% Natural & Biodegradable", "Supports Rural Artisans", "Traditional Craftsmanship", "Perfect for Diwali & Festivals"],
+    "artisan": {
+      "name": "Kulwinder Kaur",
+      "village": "Pind Malerkotla, Punjab",
+      "skill": "Clay Pottery & Diya Making",
+      "story": "Kulwinder has been making diyas for 15 years, learning the craft from her mother."
+    },
+    "image": "/products/diya-set.jpg",
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Organic Turmeric Powder",
+    "category": "Wellness",
+    "price": 180,
+    "originalPrice": 250,
+    "description": "Pure organic turmeric powder sourced directly from village farms. Rich in curcumin, this golden spice is perfect for cooking and wellness.",
+    "ingredients": ["100% Organic Turmeric Root"],
+    "benefits": ["Anti-inflammatory", "Boosts Immunity", "Natural Antioxidant", "Chemical-Free"],
+    "artisan": {
+      "name": "Harpreet Singh",
+      "village": "Pind Barnala, Punjab",
+      "skill": "Organic Farming",
+      "story": "Harpreet grows turmeric using traditional organic farming methods passed down through generations."
+    },
+    "image": "/products/turmeric.jpg",
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Hand-Stitched Phulkari Dupatta",
+    "category": "Handicrafts",
+    "price": 1899,
+    "originalPrice": 2500,
+    "description": "Authentic Punjabi phulkari dupatta with intricate hand embroidery. This traditional art form showcases the vibrant culture of Punjab.",
+    "ingredients": ["Pure Cotton Fabric", "Silk Thread", "Natural Dyes"],
+    "benefits": ["Authentic Handicraft", "Unique Design", "Supports Women Artisans", "Cultural Heritage"],
+    "artisan": {
+      "name": "Rajwinder Kaur",
+      "village": "Pind Patiala, Punjab",
+      "skill": "Phulkari Embroidery",
+      "story": "Rajwinder learned phulkari from her grandmother and now trains other women in her village."
+    },
+    "image": "/products/phulkari.jpg",
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Pure Desi Ghee (500g)",
+    "category": "Food",
+    "price": 450,
+    "originalPrice": 600,
+    "description": "Traditional A2 desi ghee made from indigenous cow milk using the bilona method. Rich in nutrients and authentic taste.",
+    "ingredients": ["A2 Cow Milk", "Traditional Bilona Method"],
+    "benefits": ["Rich in Omega-3", "Aids Digestion", "Pure & Natural", "No Additives"],
+    "artisan": {
+      "name": "Sukhdev Kaur",
+      "village": "Pind Jalandhar, Punjab",
+      "skill": "Dairy Farming & Ghee Making",
+      "story": "Sukhdev raises indigenous cows and makes ghee the traditional way her family has for decades."
+    },
+    "image": "/products/ghee.jpg",
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "Handwoven Bamboo Basket",
+    "category": "Handicrafts",
+    "price": 350,
+    "originalPrice": 500,
+    "description": "Eco-friendly bamboo basket handwoven by skilled craftswomen. Perfect for storage, gifting, or home decor.",
+    "ingredients": ["Natural Bamboo", "Cotton Thread"],
+    "benefits": ["Eco-Friendly", "Durable", "Multipurpose", "Handcrafted"],
+    "artisan": {
+      "name": "Amarjit Kaur",
+      "village": "Pind Hoshiarpur, Punjab",
+      "skill": "Bamboo Weaving",
+      "story": "Amarjit learned bamboo weaving as a child and now leads a women's cooperative in her village."
+    },
+    "image": "/products/basket.jpg",
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "Herbal Wellness Tea",
+    "category": "Wellness",
+    "price": 220,
+    "originalPrice": 300,
+    "description": "Ayurvedic herbal tea blend made from organically grown herbs. Perfect for immunity and relaxation.",
+    "ingredients": ["Tulsi", "Ginger", "Cardamom", "Cinnamon", "Black Pepper"],
+    "benefits": ["Boosts Immunity", "Aids Digestion", "Relieves Stress", "Natural & Pure"],
+    "artisan": {
+      "name": "Balwinder Kaur",
+      "village": "Pind Amritsar, Punjab",
+      "skill": "Herbal Farming",
+      "story": "Balwinder grows medicinal herbs organically and creates wellness products for her community."
+    },
+    "image": "/products/tea.jpg",
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Sacred Incense Sticks",
+    "category": "Spiritual",
+    "price": 120,
+    "originalPrice": 180,
+    "description": "Hand-rolled incense sticks made from natural ingredients. Perfect for meditation, prayer, and creating a peaceful atmosphere.",
+    "ingredients": ["Sandalwood Powder", "Rose Petals", "Natural Resins", "Essential Oils"],
+    "benefits": ["Natural Fragrance", "Chemical-Free", "Long Lasting", "Spiritual Ambiance"],
+    "artisan": {
+      "name": "Jaswinder Kaur",
+      "village": "Pind Ludhiana, Punjab",
+      "skill": "Incense Making",
+      "story": "Jaswinder creates incense sticks using recipes passed down through her family for three generations."
+    },
+    "image": "/products/incense.jpg",
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Organic Honey (250g)",
+    "category": "Food",
+    "price": 280,
+    "originalPrice": 400,
+    "description": "Pure raw honey harvested from village farms. Unprocessed and packed with natural goodness.",
+    "ingredients": ["100% Raw Honey"],
+    "benefits": ["Natural Energy", "Rich in Antioxidants", "Soothes Throat", "Pure & Unprocessed"],
+    "artisan": {
+      "name": "Paramjit Singh",
+      "village": "Pind Moga, Punjab",
+      "skill": "Beekeeping",
+      "story": "Paramjit maintains bee colonies using traditional methods, ensuring pure and sustainable honey production."
+    },
+    "image": "/products/honey.jpg",
+    "featured": false,
+    "inStock": true
+  }
+]

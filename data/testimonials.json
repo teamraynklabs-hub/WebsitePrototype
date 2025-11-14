@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Sharma",
+    "location": "Delhi",
+    "rating": 5,
+    "text": "The quality of products is exceptional! I love knowing that my purchase directly supports rural women artisans. The phulkari dupatta I bought is absolutely stunning.",
+    "image": "/icons/user-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Verma",
+    "location": "Mumbai",
+    "rating": 5,
+    "text": "Mera Pind Balle Balle is doing incredible work. The organic products are pure and authentic. I've been ordering their ghee and turmeric regularly.",
+    "image": "/icons/user-2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Anjali Kapoor",
+    "location": "Chandigarh",
+    "rating": 5,
+    "text": "Supporting this brand feels good! The artisan stories are so inspiring, and the products are high quality. Highly recommended!",
+    "image": "/icons/user-3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Vikram Singh",
+    "location": "Bangalore",
+    "rating": 5,
+    "text": "Authentic products with a beautiful story behind each one. The packaging is eco-friendly, and delivery was prompt. Will definitely order again!",
+    "image": "/icons/user-4.jpg"
+  }
+]

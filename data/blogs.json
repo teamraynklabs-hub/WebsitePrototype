@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "The Revival of Phulkari: How Rural Women Are Keeping Tradition Alive",
+    "slug": "revival-of-phulkari",
+    "excerpt": "Discover how women in Punjab villages are preserving the ancient art of phulkari embroidery while earning a sustainable livelihood.",
+    "content": "The vibrant art of phulkari embroidery has been the pride of Punjab for centuries. In recent years, rural women have taken up the mantle to preserve this beautiful tradition...",
+    "category": "Culture",
+    "author": "Mera Pind Team",
+    "date": "2024-10-15",
+    "image": "/products/phulkari.jpg",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 2,
+    "title": "From Farm to Table: The Journey of Organic Turmeric",
+    "slug": "organic-turmeric-journey",
+    "excerpt": "Follow the incredible journey of organic turmeric from village farms to your kitchen, and learn about its amazing health benefits.",
+    "content": "Turmeric, the golden spice of India, has been used for thousands of years in cooking and traditional medicine. In the villages of Punjab, farmers like Harpreet Singh...",
+    "category": "Wellness",
+    "author": "Mera Pind Team",
+    "date": "2024-09-28",
+    "image": "/products/turmeric.jpg",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 3,
+    "title": "Women Empowerment Through Handicrafts: Stories of Success",
+    "slug": "women-empowerment-handicrafts",
+    "excerpt": "Inspiring stories of rural women who transformed their lives through traditional handicraft skills and community support.",
+    "content": "In the heart of rural Punjab, a quiet revolution is taking place. Women who were once confined to household chores are now skilled artisans...",
+    "category": "Empowerment",
+    "author": "Mera Pind Team",
+    "date": "2024-08-12",
+    "image": "/products/basket.jpg",
+    "readTime": "6 min read"
+  }
+]
