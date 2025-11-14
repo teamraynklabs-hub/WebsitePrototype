@@ -3,7 +3,7 @@ import { Inter } from "next/font/google"
 import "./globals.css"
 import { Navbar } from "@/components/shared/navbar"
 import { Footer } from "@/components/shared/footer"
-import { CartProvider } from "@/lib/cart-context"
+import { Providers } from "./providers"
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -21,13 +21,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <CartProvider>
+        <Providers>
           <Navbar />
           <main className="min-h-screen">
             {children}
           </main>
           <Footer />
-        </CartProvider>
+        </Providers>
       </body>
     </html>
   )
