@@ -21,7 +21,7 @@ export default function AboutPage() {
     <div className="wheat-pattern">
       <div className="bg-gradient-to-r from-mustard-500 to-orange-600 text-white py-16">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">About Mera Pind बल्ले बल्ले</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">About Mera Pind ਬੱਲੇ ਬੱਲੇ</h1>
           <p className="text-xl text-white/90 max-w-3xl">
             Empowering rural women through authentic handmade products
           </p>

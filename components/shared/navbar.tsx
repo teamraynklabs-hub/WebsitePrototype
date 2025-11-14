@@ -26,15 +26,14 @@ export function Navbar() {
     <nav className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" className="flex items-center space-x-2">
-            <div className="flex items-center">
-              <span className="text-2xl font-bold gradient-warm bg-clip-text text-transparent">
-                Mera Pind
-              </span>
-              <span className="ml-2 text-xl font-semibold text-mustard-600">
-                बल्ले बल्ले
-              </span>
-            </div>
+          <Link href="/" className="flex items-center flex-shrink-0">
+            {/* Logo image optimized for mobile and desktop */}
+            <img
+              src="/logo.png"
+              alt="Mera Pind Balle Balle"
+              className="h-8 md:h-12 w-auto object-contain max-w-[120px] md:max-w-[160px]"
+            />
+            <span className="sr-only">Mera Pind Balle Balle</span>
           </Link>
 
           <div className="hidden md:flex items-center space-x-6">
