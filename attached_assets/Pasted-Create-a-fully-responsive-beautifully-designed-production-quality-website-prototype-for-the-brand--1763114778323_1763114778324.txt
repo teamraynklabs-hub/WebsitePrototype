@@ -1,0 +1,211 @@
+Create a fully responsive, beautifully designed, production-quality website prototype for the brand Mera Pind Balle Balle using:
+
+Next.js (latest App Router)
+
+React
+
+Tailwind CSS
+
+TypeScript
+
+ShadCN UI
+
+Local JSON as product data
+
+No backend required
+
+This website is for a rural empowerment brand. The logo (Indian woman with raised fist, wheat background, orange-yellow burst, Punjabi + English text) represents:
+➡️ Women Empowerment
+➡️ Rural India
+➡️ Self-Reliant Villages
+➡️ Authentic Handmade Products
+➡️ Pride + Strength
+
+🔥 Design Style (IMPORTANT)
+
+Use the logo as the base inspiration:
+
+Vibrant mustard yellow, orange, warm earthy tones
+
+Punjabi + rural village texture elements
+
+Subtle grains/wheat pattern in background sections
+
+Rounded cards, soft shadows, warm gradients
+
+Hero banner inspired by Indian bazaar + village handmade energy
+
+Typography: mix of modern + desi feel (not too traditional, not too corporate)
+
+Use Illustrations + icons that represent: handmade, women-led, rural craft, natural, eco-friendly
+
+Website must look premium, emotional, credible, and brand-heavy.
+
+📌 Create These Pages (FULL STRUCTURE)
+1. Home Page
+
+Full-screen hero:
+
+Tagline: “Empowering Rural Women, One Handmade Product At A Time.”
+
+Subtext: “Now Every Village Will Be Self Reliant.”
+
+Call-to-action: “Explore Products”
+
+Sections:
+
+Featured Products
+
+Categories (Spiritual, Wellness, Food, Handicrafts)
+
+‘From Village to You’ story slider
+
+‘Women Behind The Brand’ photo grid
+
+Rural India background patterns
+
+Testimonials slider
+
+Instagram-style reel section placeholder
+
+2. Products Page
+
+Grid layout with filters:
+
+Category Filter
+
+Price Range Filter
+
+Search Bar
+
+Product cards with:
+
+Photo
+
+Title
+
+Category
+
+Price
+
+“Add to Cart”
+
+Color theme: warm yellow + earthy green accents
+
+3. Product Detail Page
+
+Large product image
+
+Description
+
+Ingredients / Benefits section
+
+Village-made stamp (badge)
+
+“Meet the Artisan” mini-section
+
+Add to Cart
+
+Related Products
+
+4. About Page
+
+Brand story
+
+Mission: “Pride. Empowerment. Authenticity.”
+
+Illustrated timeline: Village → Training → Product → Customer
+
+Women empowerment facts
+
+Rural unit photos (placeholder images)
+
+5. Story Page (Emotional Page)
+
+Dedicated emotional storytelling page:
+
+“From Village to You” full-width storytelling
+
+Real artisan stories (dummy data)
+
+Photo + name + village + skill
+
+Text section inspired by The Better India storytelling style
+
+6. Blog Page
+
+Blog listing grid
+
+Blog detail page (dummy content)
+
+SEO-ready layout
+
+7. Contact Page
+
+Contact form (client-side only)
+
+Map placeholder
+
+WhatsApp button
+
+Email + phone info
+
+8. Cart Page
+
+LocalStorage-based cart system
+
+Add/remove/qty update
+
+Order Summary
+
+“Proceed to Checkout” (disabled in prototype)
+
+🧾 Additional System Features
+
+Mobile responsive for ALL pages
+
+Sticky navbar + animated transitions
+
+Footer with social icons (Facebook, Instagram, YouTube, Pinterest)
+
+Meta tags for SEO on every page
+
+Use /public/logo.png (placeholder) for brand logo
+
+Include wheat pattern background or SVG texture
+
+Demo product images placed in /public/products/
+
+🔧 Technical Requirements
+
+Provide COMPLETE folder structure
+
+Provide FULL SOURCE CODE for every file
+
+Include instructions for:
+
+How to run locally (npm install, npm run dev)
+
+How to ZIP the project in Replit
+
+How to upload ZIP to Render
+
+Environment optimizations for production
+
+🎯 Objective
+
+This prototype is ONLY for presentation purpose and must look:
+
+Professional
+
+Emotionally appealing
+
+Strong branding
+
+High-quality animations
+
+Clean code
+
+Ready-to-show in a meeting
+
+Deliver it as a fully functional prototype using ONLY frontend technologies."**
